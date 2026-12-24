@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:28:50+09:00",
+  "updatedAt": "2026-12-24T23:45:05+09:00",
   "events": [
     {
       "id": "mpb-2026-policy-mvp",
@@ -463,6 +463,29 @@
       ],
       "hints": [],
       "verifiedAt": "2026-12-23T02:40:18+09:00"
+    },
+    {
+      "id": "mohw-20261224-1",
+      "title": "기억하고 싶은 순간, 지키고 싶은 일상 댓글 이벤트",
+      "org": "보건복지부",
+      "orgDomain": "www.mohw.go.kr",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380789",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-03",
+      "announceDate": "2027-01-06",
+      "prizeType": "pay",
+      "prizeText": "네이버페이 5천원 (80명 추첨)·1만원 (20명 선정)",
+      "winners": 100,
+      "loginRequired": true,
+      "personalInfo": "sns",
+      "minutes": null,
+      "steps": [
+        "보건복지부 유튜브 채널 구독",
+        "숏드라마 「잊어도 살아지는 날들」 본편 보기",
+        "영상에 마음에 남은 장면이나 지키고 싶은 일상을 댓글로 쓰기"
+      ],
+      "hints": [],
+      "verifiedAt": "2026-12-24T23:45:05+09:00"
     },
     {
       "id": "mohw-2026-nosmoking-plus",
