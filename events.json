@@ -1,77 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:14:59+09:00",
+  "updatedAt": "2026-12-26T08:14:12+09:00",
   "events": [
-    {
-      "id": "1894-2026-12-quiz",
-      "title": "2026년 12월 홈페이지 퀴즈 이벤트",
-      "org": "동학농민혁명기념재단",
-      "orgDomain": "1894.or.kr",
-      "url": "https://www.1894.or.kr/main/?menu=346&mode=write&no=23",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-25",
-      "announceDate": null,
-      "prizeType": "pay",
-      "prizeText": "네이버페이 상품권 1만원권 (30명)",
-      "winners": 30,
-      "loginRequired": false,
-      "personalInfo": "name_phone",
-      "minutes": null,
-      "steps": [
-        "재단 누리집 ‘현재이벤트’ 접속",
-        "퀴즈 정답 선택",
-        "이름·휴대폰번호 입력 후 제출"
-      ],
-      "hints": [],
-      "verifiedAt": "2026-12-23T02:00:00+09:00"
-    },
-    {
-      "id": "hira-2027-fortune-comment",
-      "title": "2027년 새해 운세 댓글 이벤트",
-      "org": "건강보험심사평가원",
-      "orgDomain": "mohw.go.kr",
-      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380779",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-25",
-      "announceDate": "2026-12-30",
-      "prizeType": "coffee",
-      "prizeText": "메가MGC커피 아메리카노 모바일 쿠폰 (50명)",
-      "winners": 50,
-      "loginRequired": true,
-      "personalInfo": "sns",
-      "minutes": null,
-      "steps": [
-        "건강보험심사평가원 인스타그램 팔로우",
-        "캐릭터를 골라 선 따라가기",
-        "확인한 2027년 운세를 댓글로 남기기",
-        "이벤트 참여 폼 작성"
-      ],
-      "hints": [],
-      "verifiedAt": "2026-12-23T02:00:00+09:00"
-    },
-    {
-      "id": "kca-2026-swallow-campaign",
-      "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인",
-      "org": "한국소비자원",
-      "orgDomain": "kca.go.kr",
-      "url": "https://www.kca.go.kr/home/sub.do?menukey=4003&mode=view&no=1004582867",
-      "startDate": "2026-11-16",
-      "endDate": "2026-12-25",
-      "announceDate": null,
-      "prizeType": "coffee",
-      "prizeText": "투썸플레이스 모바일 커피 상품권 4,700원권 (200명)",
-      "winners": 200,
-      "loginRequired": true,
-      "personalInfo": "sns",
-      "minutes": null,
-      "steps": [
-        "본인 SNS에 캠페인 포스터와 필수 해시태그 2개 게시(전체 공개)",
-        "네이버폼에서 삼킴사고 설문 완료",
-        "게시물 캡처와 주소를 네이버폼으로 제출"
-      ],
-      "hints": [],
-      "verifiedAt": "2026-12-23T02:00:00+09:00"
-    },
     {
       "id": "ijto-2026-12-data-quiz",
       "title": "2026년 12월 제주 관광 데이터 한 판!",
