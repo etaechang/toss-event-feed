@@ -1,53 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:13:41+09:00",
+  "updatedAt": "2026-12-29T08:15:52+09:00",
   "events": [
-    {
-      "id": "ebs-2026-satisfaction-survey",
-      "title": "2026 EBS 고객만족도 설문조사 이벤트",
-      "org": "한국교육방송공사(EBS)",
-      "orgDomain": "ebs.co.kr",
-      "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-28",
-      "announceDate": null,
-      "prizeType": "pay",
-      "prizeText": "네이버페이 포인트 쿠폰 5,000원 (400명)",
-      "winners": 400,
-      "loginRequired": true,
-      "personalInfo": "signup",
-      "minutes": null,
-      "steps": [
-        "EBS 로그인 후 ‘설문조사참여하기’ 선택",
-        "개인정보 활용 동의 후 설문 끝까지 완료",
-        "당첨 시 확인 기간에 배송정보 입력"
-      ],
-      "hints": [],
-      "verifiedAt": "2026-12-23T02:40:18+09:00"
-    },
-    {
-      "id": "geumcheon-2027-harmony-survey",
-      "title": "2027 금천하모니축제 발전방안 수립을 위한 설문조사",
-      "org": "서울특별시 금천구",
-      "orgDomain": "geumcheon.go.kr",
-      "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272283",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-28",
-      "announceDate": null,
-      "prizeType": "coffee",
-      "prizeText": "5천원 상당 커피쿠폰 (100명 추첨)",
-      "winners": 100,
-      "loginRequired": false,
-      "personalInfo": "name_phone",
-      "minutes": null,
-      "steps": [
-        "공지의 설문 링크로 구글폼 열기",
-        "설문 응답",
-        "이름·연락처 입력 후 제출"
-      ],
-      "hints": [],
-      "verifiedAt": "2026-12-23T02:40:18+09:00"
-    },
     {
       "id": "smc-2026-12-word-quiz",
       "title": "월간 <서울의회> 12월호 낱말 퀴즈 이벤트",
